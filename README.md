@@ -1,24 +1,28 @@
 # Olá, eu sou o Samuel Leonardo! 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas** no IF Sudeste MG, com conclusão prevista para **Julho de 2026**. Atualmente, atuo como estagiário de TI, unindo conhecimentos de infraestrutura e redes com a paixão por desenvolver soluções via código.
+Técnico de informática na Santa Casa de Bom Sucesso e estudante de
+Análise e Desenvolvimento de Sistemas no IF Sudeste MG (conclusão
+prevista para Dezembro de 2026). Uno experiência em infraestrutura e
+redes com a paixão por desenvolver soluções via código.
 
-### 🚀 Sobre Mim
-- 📍 Buscando oportunidades como **Desenvolvedor Júnior / Assistente de TI** na região de **Minas Gerais**.
-- 🛠️ Experiência prática em suporte técnico, manutenção de redes e configuração de ativos (pfSense).
-- 🎓 Técnico em Informática e futuro Analista de Sistemas.
+## 🚀 Sobre mim
+- 📍 Buscando oportunidades como Desenvolvedor Júnior, QA Júnior ou
+  Analista de Sistemas Júnior, com foco em vagas remotas.
+- 🛠️ Mais de 2 anos de experiência em suporte técnico, redes,
+  servidores e sistemas de gestão hospitalar (ERP).
 
-### 💻 No que estou focando agora:
-- Java.
-- Desenvolvimento de APIs e Lógica de Programação.
-- Automatização de tarefas (unindo Redes + Dev).
+## 💻 No que estou focando agora
+- Java
+- Desenvolvimento de APIs e lógica de programação
+- Automatização de tarefas (unindo Redes + Dev)
 
-### 🛠️ Tecnologias e Ferramentas:
-- **Linguagens:** Java, Python, JavaScript e HTML/CSS.
-- **Infra:** Linux, Windows Server, Redes, pfSense.
-- **Ferramentas:** Git, GitHub, VS Code.
+## 🛠️ Tecnologias e Ferramentas
+- **Linguagens:** JavaScript, Java, C++, PHP, SQL, HTML/CSS
+- **Back-end e bancos:** Node.js, MySQL, MariaDB
+- **Infra:** Linux, Windows Server, Active Directory, DNS/DHCP,
+  VLAN/VPN, pfSense
+- **Ferramentas:** Git, GitHub, VS Code, GLPI, Spiceworks
 
----
-
-### 📫 Como me encontrar:
-- **LinkedIn:** https://www.linkedin.com/in/samuel-leonardo/
-- **E-mail:** samuelcandeia45@gmail.com
+## 📫 Como me encontrar
+- LinkedIn: https://www.linkedin.com/in/samuel-leonardo/
+- E-mail: samuelcandeia45@gmail.com
